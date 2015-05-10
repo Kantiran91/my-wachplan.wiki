@@ -8,11 +8,16 @@ Die Issuses von google Code (noch ca. 24) werden abgearbeitet.
 Neue Issuses sollen aber nur noch auf Github angelegt werden. (Stand 10.05.2015)
 
 ## Git repository 
-Version 0.4.2 und früher [google code](https://code.google.com/p/my-wachplan/)
-Version 0.5 [github](https://github.com/Kantiran91/my-wachplan)
+Version 0.4.2 und früher [Google Code](https://code.google.com/p/my-wachplan/)
+Version 0.5 [Github](https://github.com/Kantiran91/my-wachplan)
 
 ## Entwicklungsrichtlinien
-Styleguide angelehnt an:[pear](http://pear.php.net/manual/de/standards.sample.php)
+Styleguide angelehnt an:[Pear](http://pear.php.net/manual/de/standards.sample.php)
+Auskommentierte Codestellen sind wie folgt zu kennzeichnen ////.
+Beispiel:`if(true) { 
+$i = 5;
+//// $i = 10;
+}`
 
 ## license
  ![CC by 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)
