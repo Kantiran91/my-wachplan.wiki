@@ -14,7 +14,8 @@ Version 0.5 [Github](https://github.com/Kantiran91/my-wachplan)
 ## Entwicklungsrichtlinien
 Styleguide angelehnt an:[Pear](http://pear.php.net/manual/de/standards.sample.php)
 Auskommentierte Codestellen sind wie folgt zu kennzeichnen ////.
-Beispiel:`if(true) { 
+Beispiel:
+`if(TRUE) { 
 $i = 5;
 //// $i = 10;
 }`
