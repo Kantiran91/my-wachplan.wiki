@@ -12,6 +12,7 @@ Version 0.4.2 und früher [google code](https://code.google.com/p/my-wachplan/)
 Version 0.5 [github](https://github.com/Kantiran91/my-wachplan)
 
 ## Entwicklungsrichtlinien
+Styleguide angelehnt an:[pear](http://pear.php.net/manual/de/standards.sample.php)
 
 ## license
  ![CC by 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)
