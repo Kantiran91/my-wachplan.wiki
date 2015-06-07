@@ -17,6 +17,7 @@ Styleguide angelehnt an:[Pear](http://pear.php.net/manual/de/standards.sample.ph
 
 Auskommentierte Codestellen sind wie folgt zu kennzeichnen ////.
 Beispiel:
+
 `if(TRUE) { 
 $i = 5;
 //// $i = 10;
