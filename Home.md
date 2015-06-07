@@ -9,6 +9,7 @@ Neue Issuses sollen aber nur noch auf Github angelegt werden. (Stand 10.05.2015)
 
 ## Git repository 
 Version 0.4.2 und früher [Google Code](https://code.google.com/p/my-wachplan/)
+
 Version 0.5 [Github](https://github.com/Kantiran91/my-wachplan)
 
 ## Entwicklungsrichtlinien
